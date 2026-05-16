@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+}
+
+/* Animación de pulso de luces para simular que la PWA reacciona al juego */
+@keyframes arcadeGlow {
+  0%, 100% { box-shadow: 0 0 15px rgba(0, 255, 128, 0.2); }
+  50% { box-shadow: 0 0 30px rgba(0, 255, 128, 0.6); }
+}
+.arcade-container-glow {
+  animation: arcadeGlow 3s infinite;
+}
